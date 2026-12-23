@@ -5,22 +5,22 @@
 class Bruin < Formula
   desc "Bruin is a command-line tool for validating and running data transformations on SQL and Python."
   homepage "https://getbruin.com"
-  version "0.11.865"
+  version "0.11.866"
 
   depends_on "git"
 
   on_macos do
     on_intel do
-      url "https://github.com/bruin-data/bruin/releases/download/v0.11.865/bruin_Darwin_x86_64.tar.gz"
-      sha256 "985c33337bdd2bfaeafbfc485438168a7f89116eb2e50c0fee06c659ee92fcdf"
+      url "https://github.com/bruin-data/bruin/releases/download/v0.11.866/bruin_Darwin_x86_64.tar.gz"
+      sha256 "0bf5c46b4fc4d60ba5a146d1a24dce2b51124f51467744af1b144176f96f2543"
 
       def install
         bin.install "bruin"
       end
     end
     on_arm do
-      url "https://github.com/bruin-data/bruin/releases/download/v0.11.865/bruin_Darwin_arm64.tar.gz"
-      sha256 "277c6caea0cf56364b8f1ac97760e056b3fa321bcfb3e458d494fd9515d6c957"
+      url "https://github.com/bruin-data/bruin/releases/download/v0.11.866/bruin_Darwin_arm64.tar.gz"
+      sha256 "adf0f44b3534113ca1ca50cde6de983d00a3b383b1d6192e83228e356f17288a"
 
       def install
         bin.install "bruin"
@@ -31,8 +31,8 @@ class Bruin < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/bruin-data/bruin/releases/download/v0.11.865/bruin_Linux_x86_64.tar.gz"
-        sha256 "85a2fd3eca38890fd90fa93cc73e4754db49a2a3f47fd167d4370c175347ae2d"
+        url "https://github.com/bruin-data/bruin/releases/download/v0.11.866/bruin_Linux_x86_64.tar.gz"
+        sha256 "d490f1a103d7509160f3bc5ad5da68b357781c9a05415351f277de82a20aeb4b"
 
         def install
           bin.install "bruin"
@@ -41,8 +41,8 @@ class Bruin < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/bruin-data/bruin/releases/download/v0.11.865/bruin_Linux_arm64.tar.gz"
-        sha256 "81ed0b7592828b9fd31ff64dcc1b0eef91589bdfe6f60e211af3ea011d9d606c"
+        url "https://github.com/bruin-data/bruin/releases/download/v0.11.866/bruin_Linux_arm64.tar.gz"
+        sha256 "55c260d6b9a2e3f220a45a7eabdfb508fb23c482ac120575f04e451ad593f760"
 
         def install
           bin.install "bruin"
